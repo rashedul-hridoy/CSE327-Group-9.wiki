@@ -1,6 +1,7 @@
-Naming Conventions:
 
-Variable Name:
+**Naming Conventions**
+
+**Variable Name:**
 A variable name cannot be ambiguous. The variable name should be meaningful so that we can understand what kind of data the variable actually stores. The variable name will be in lower case. For multiple word variables, the name should be in “lower_case_with_underscore”.
 
 Example:
